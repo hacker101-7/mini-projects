@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+  height: 100%;
+  background-color: #0a192f;
+  color: #0a192f;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica,
+    Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Tabular numerals for all monetary figures */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: 'tnum';
+}
+
+/* Blueprint panel: crisp white drafting surface with faint graph paper */
+.blueprint-panel {
+  background-color: #f8fafc;
+  background-image: linear-gradient(to right, rgba(203, 213, 225, 0.5) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(203, 213, 225, 0.5) 1px, transparent 1px);
+  background-size: 24px 24px;
+  border: 1px solid #0f294a;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #0f294a;
+}
+
+/* Sharp blueprint divider */
+.rule {
+  border: none;
+  border-top: 1px solid #0f294a;
+}
+
+/* Thin scrollbars for the terminal feel */
+.thin-scroll::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.thin-scroll::-webkit-scrollbar-thumb {
+  background: #0f294a;
+}
+.thin-scroll::-webkit-scrollbar-track {
+  background: #e2e8f0;
+}
+
+@keyframes pulse-blueprint {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+.animate-blueprint {
+  animation: pulse-blueprint 1.6s ease-in-out infinite;
+}
